@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project analyses customer satisfaction and dissatisfaction patterns using a dataset containing over **120,000 airline passenger records**.
+This project analyses customer  dissatisfaction patterns using a dataset containing over **120,000 airline passenger records**.
 
 The analysis examines passenger demographics, flight characteristics, travel behaviour and service ratings across multiple customer touchpoints to identify patterns associated with passenger dissatisfaction.
 
@@ -29,7 +29,7 @@ The interactive Power BI dashboard provides insights into overall customer satis
 
 ### 3.1 Executive Overview
 
-![Airline Customer Satisfaction Dashboard](Dano_airline_customer_rating.png)
+![Airline Customer Dissatisfaction Analytics Dashboard](Dano_airline_customer_rating.png)
 
 ## 4. Dataset Description
 
@@ -130,9 +130,7 @@ This project demonstrates how Business Intelligence can be applied to airline cu
 By examining passenger demographics, travel characteristics and individual service touchpoints, the analysis provides insights that can help management prioritise improvement initiatives and make more informed operational decisions.
 
 Ultimately, the project highlights the value of transforming customer data into meaningful insights that support improved passenger experiences and customer retention.
-
 ---
-
 **Author:** Samuel Shobowale
 
 **Tools & Technologies:** Microsoft Power BI | Power Query | DAX
