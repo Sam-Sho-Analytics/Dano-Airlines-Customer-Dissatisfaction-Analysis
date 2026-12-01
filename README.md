@@ -32,8 +32,7 @@ The interactive Power BI dashboard provides insights into overall customer satis
 
 ### 3.1 Executive Overview
 
-![Airline Customer Satisfaction Dashboard](Dano-airlinecustomerrating.png)
-#
+![Airline Customer Satisfaction Dashboard](Dano_airline_customer_rating.png)
 
 ## 4. Dataset Description
 
