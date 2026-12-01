@@ -25,7 +25,7 @@ The project addresses the following business questions:
 
 ## 3. Dashboard Preview
 
-The interactive Power BI dashboard provides insights into overall customer satisfaction, passenger segmentation and the service-related factors associated with dissatisfaction.
+The interactive Power BI dashboard provides insights into overall customer dissatisfaction, passenger segmentation and the service-related factors associated with dissatisfaction.
 
 ### 3.1 Executive Overview
 
