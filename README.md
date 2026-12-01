@@ -1,7 +1,6 @@
-# Dano-Airlines-Customer-Satisfaction-Analysis
+# Dano-Airlines-Customer-Dissatisfaction-Analysis
 
-
-# ✈️ Dano-Airlines Customer Satisfaction & Dissatisfaction Analysis | Power BI
+# ✈️ Dano-Airlines Customer Dissatisfaction Analysis | Power BI
 
 ## 1. Project Overview
 
